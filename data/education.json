@@ -1,0 +1,16 @@
+[
+    {
+        "university": "Semarang State Polytechnic",
+        "logo": "images/polines-logo.png",
+        "major": "Diploma III in Electronics Engineering",
+        "year": "2023 - 2026",
+        "description": "GPA 3.42 of 4; Electrical Engineering student at Semarang State Polytechnic. Strong interest in microcontrollers, PLC, IoT, and electronic systems; Active in practical trainer kit development and circuit analysis during internship at CV Sarana Cipta Media."
+    },
+    {
+        "university": "SMAN 1 Kendal",
+        "logo": "images/logo smanik.png",
+        "major": "Science / General Education",
+        "year": "2020 - 2023",
+        "description": "High school education background located in Kendal, Central Java. Recognized as the Kendal Regency Adiwiyata Ambassador (2021) for outstanding commitment to environmental preservation, spearheading green campaigns, and driving community-wide ecological awareness"
+    }
+]

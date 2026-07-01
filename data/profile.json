@@ -1,0 +1,33 @@
+{
+    "name": "Muhammad Adi Saifullah",
+    "title": "D3 Electronic Engineering",
+    "description": "Active Electronic Engineering student at Politeknik Negeri Semarang with a strong interest in microcontrollers, PLC, and IoT. Possesses solid practical, analytical, and communication skills. Curious, disciplined, and a team player with hands-on experience in circuit design, PCB assembly, and hardware troubleshooting gained through academic projects and professional internship.",
+    "profileImage": "images/me.png",
+    "email": "adisaifullah004@gmail.com",
+    "phone": "+62 896-4884-5396",
+    "address": "Pegandon, Kendal, Jawa Tengah",
+    "socialMedia": [
+        {
+            "platform": "LinkedIn",
+            "url": "https://www.linkedin.com/in/muhammad-adi-saifullah-333419419?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+        },
+        {
+            "platform": "Instagram",
+            "url": "https://www.instagram.com/saifullah.adi?utm_source=qr"
+        }
+    ],
+    "cv": {
+        "text": "Download CV",
+        "file": "docs/CV Adi.pdf",
+        "icon": "fas fa-file-pdf"
+    },
+    "skills": [
+        {"name": "Microcontroller Programming", "icon": "fas fa-microchip", "level": 70},
+        {"name": "Internet of Things", "icon": "fas fa-wifi", "level": 70},
+        {"name": "Circuit Design & Wiring", "icon": "fas fa-project-diagram", "level": 85},
+        {"name": "PCB Assembly & Soldering", "icon": "fas fa-tools", "level": 90},
+        {"name": "PLC & HMI", "icon": "fas fa-industry", "level": 65},
+        {"name": "Problem Solving", "icon": "fas fa-lightbulb", "level": 85},
+        {"name": "Team Collaboration", "icon": "fas fa-users", "level": 90}
+    ]
+}

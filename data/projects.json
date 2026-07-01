@@ -1,0 +1,56 @@
+[
+    {
+        "title": "Assembly and Electrical Wiring of Smart Residential Trainer Kits",
+        "year": "2025",
+        "partner": "Internship CV Sarana Cipta Media",
+        "role": "Quality Assurance",
+        "description": "Executed precise mechanical assembly and structured electrical wiring for residential and intelligent control trainer modules. Installed core hardware elements including terminal blocks, fuse links, and discrete circuit components, ensuring layout optimization according to engineering blueprints.",
+        "image": "images/1.jpeg",
+        "link": "https://example.com/project1"
+    },
+    {
+        "title": "Functional Testing & Demonstration of Traffic Light Automation System",
+        "year": "2025",
+        "partner": "Internship CV Sarana Cipta Media",
+        "role": "Quality Assurance",
+        "description": "Conducted functional testing and field validation of the PLC-based Traffic Light simulation system. Collaborated with end-users to demonstrate the real-time interaction between PLC logic sequences, HMI SCADA monitors, and structural signal cabling.",
+        "image": "images/2.jpeg",
+        "link": "https://example.com/project2"
+    },
+    {
+        "title": "Wiring Integration & Commissioning for Frequency Control Speed Regulation System",
+        "year": "2025",
+        "partner": "Internship CV Sarana Cipta Media",
+        "role": "Quality Assurance",
+        "description": "Handled the electrical wiring integration for a 3-phase industrial motor simulation panel (KTN-003). Calibrated electrical links between magnetic contactors, overload relays, and analog measurement instruments for dynamic frequency control testing.",
+        "image": "images/3.jpeg",
+        "link": "https://example.com/project3"
+    },
+    {
+        "title": "Calibration & Troubleshooting of Portable Solar Power Kit Simulator",
+        "year": "2025",
+        "partner": "Internship CV Sarana Cipta Media",
+        "role": "Quality Assurance",
+        "description": "Conducted diagnostic testing on a portable solar-to-AC power inverter training module. Performed precise parameter verification using continuous multimeter tracking to ensure safe power transformation, voltage regulation, and accurate digital display outputs.",
+        "image": "images/4.jpeg",
+        "link": "https://example.com/project4"
+    },
+    {
+        "title": "Component Assembly & Point-to-Point Internal Wiring Integration",
+        "year": "2025",
+        "partner": "Internship CV Sarana Cipta Media",
+        "role": "Quality Assurance",
+        "description": "Integrated dense internal circuitry networks for multi-functional educational training boards. Spearheaded the physical mounting and complex cable management of stepper motor drivers, terminal interfaces, and backpanel routing.",
+        "image": "images/5.jpeg",
+        "link": "https://example.com/project5"
+    },
+    {
+        "title": "Quality Assurance, Wiring Verification, and Functional Hardware Inspection",
+        "year": "2025",
+        "partner": "Internship CV Sarana Cipta Media",
+        "role": "Quality Assurance",
+        "description": "Performed comprehensive Quality Assurance (QA) audits across complete training systems, including Analog Circuit boards and Power Distribution grids. Verified point-to-point structural connectivity to eliminate risk of shorts prior to final operational handoff.",
+        "image": "images/6.jpeg",
+        "link": "https://example.com/project6"
+    }
+]
